@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Grand Touring Co.</title>
+  <meta name="description" content="Grand Touring Co. — timeless European-inspired motoring goods." />
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Grand Touring Co. home">
+        <!-- Replace this with your final crest SVG when ready -->
+        <img class="brand__mark" src="assets/crest-placeholder.svg" alt="Grand Touring Co. crest" />
+        <span class="brand__name">Grand Touring Co.</span>
+      </a>
+
+      <nav class="nav">
+        <a href="#shop">Shop</a>
+        <a href="#story">Story</a>
+        <a href="#badge">DTG Badge</a>
+        <a href="#contact" class="btn btn--sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Classic European • Modern execution</p>
+          <h1>Timeless motoring goods.<br/>Built to last.</h1>
+          <p class="lead">
+            A luxury-inspired marque for people who live for long roads, clean design,
+            and purposeful details.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#shop">Explore drops</a>
+            <a class="btn btn--ghost" href="#badge">See the DTG badge</a>
+          </div>
+
+          <div class="hero__micro">
+            <span>Premium blanks</span>
+            <span>DTG now • embroidery later</span>
+            <span>Limited runs</span>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="card">
+            <div class="card__top">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="card__body">
+              <p class="card__label">Marque Crest</p>
+              <div class="crest-frame">
+                <img src="assets/crest-placeholder.svg" alt="" />
+              </div>
+              <p class="card__hint">Replace with final shield/roundel SVG</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SHOP / DROPS -->
+    <section id="shop" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>First Drop</h2>
+          <p>Simple lineup to start. Add SKUs later (Shopify / Stripe / Printful).</p>
+        </div>
+
+        <div class="grid">
+          <article class="product">
+            <div class="product__img placeholder">Hoodie</div>
+            <h3>Front Crest Hoodie</h3>
+            <p>Left-chest crest. Heavyweight feel. Clean fit.</p>
+            <button class="btn btn--ghost" data-toast="Drop list coming soon.">Notify me</button>
+          </article>
+
+          <article class="product">
+            <div class="product__img placeholder">Tee</div>
+            <h3>Marque Tee</h3>
+            <p>Minimal crest. Timeless silhouette. Easy daily wear.</p>
+            <button class="btn btn--ghost" data-toast="Drop list coming soon.">Notify me</button>
+          </article>
+
+          <article class="product">
+            <div class="product__img placeholder">Sticker</div>
+            <h3>Trailer / Toolbox Decal</h3>
+            <p>High-contrast mark. Looks right on metal and glass.</p>
+            <button class="btn btn--ghost" data-toast="Drop list coming soon.">Notify me</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="section section--alt">
+      <div class="container split">
+        <div>
+          <h2>Built like the classics</h2>
+          <p class="lead">
+            Inspired by old-world coachbuilders and modern endurance paddocks —
+            elegant, not loud. The mark stands on its own.
+          </p>
+
+          <ul class="bullets">
+            <li>Marque-first design (crest/roundel language)</li>
+            <li>Premium materials + tight execution</li>
+            <li>Small runs, consistent quality control</li>
+          </ul>
+        </div>
+
+        <div class="quote">
+          <p>“Old school, but classic — stands the test of time.”</p>
+          <span>— Grand Touring Co.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DTG BADGE / MOCKUP -->
+    <section id="badge" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>DTG Badge</h2>
+          <p>Use this area for your mockup shots and badge variants (bone / black / lime outlines).</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="panel">
+            <h3>Badge placements</h3>
+            <div class="mini-grid">
+              <div class="mini placeholder">Left-chest</div>
+              <div class="mini placeholder">Trailer side</div>
+              <div class="mini placeholder">Hat front</div>
+              <div class="mini placeholder">Briefcase stamp</div>
+            </div>
+            <p class="muted">Drop your mockup images into <code>/assets</code> and replace placeholders.</p>
+          </div>
+
+          <div class="panel">
+            <h3>Email list</h3>
+            <p>Collect early supporters. This can forward to your inbox (Formspree) or to Mailchimp later.</p>
+
+            <form class="form" action="#" onsubmit="return false;">
+              <label>
+                <span>Email</span>
+                <input type="email" placeholder="you@example.com" required />
+              </label>
+              <button class="btn" data-toast="Demo only — wire this to Formspree/Mailchimp.">Join</button>
+              <p class="muted">No spam. Just drops + early access.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section--alt">
+      <div class="container split">
+        <div>
+          <h2>Contact</h2>
+          <p class="lead">Collabs, wholesale, or sponsorship-style partnerships.</p>
+          <p class="muted">
+            Add your real email + social links here when ready.
+          </p>
+
+          <div class="contact">
+            <a class="btn btn--ghost" href="mailto:hello@grandtouringco.com">hello@grandtouringco.com</a>
+            <a class="btn btn--ghost" href="#" data-toast="Add your Instagram link.">Instagram</a>
+          </div>
+        </div>
+
+        <div class="footer-card">
+          <p class="muted">© <span id="year"></span> Grand Touring Co.</p>
+          <p class="muted">Designed for mobile. Built to scale.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></scri
